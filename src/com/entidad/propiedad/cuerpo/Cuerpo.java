@@ -1,0 +1,17 @@
+package com.entidad.propiedad.cuerpo;
+
+public enum Cuerpo {
+FUERZA,
+AGILIDAD,
+DESTREZA,
+RESISTENCIA,
+DUREZA,
+DENSIDAD,
+BELLEZA,
+CAPACIDAD,
+PESO,
+MASA,
+TIEMPODEAGONIA,
+MOVIMIENTO,
+VELOCIDAD,
+}
