@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
  */
 public class LectorDeGanancia {
 
+	
     public record ResultadoCalculoPasivo(
         long segundosEfectivosDeProduccionReal,
         double cantidadDeOroTotalGeneradoSinExploits
